@@ -3,11 +3,17 @@ on:
   schedule: [{cron: "0 0 * * *"}]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v4
+
+      - name: Create directory
+        run: mkdir -p profile
 
       - name: Stats card
         uses: stats-organization/github-readme-stats-action@v2
@@ -26,9 +32,8 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit
-        uses: stefanzweifel/git-auto-action@v1.8.0
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
-          git-config-name: github-actions[bot]
-          git-config-email: github-actions[bot]@users.noreply.github.com
-          commit-only-if-changed: true
-          commit-message: "update stats"   
+          commit_message: "update stats"
+          commit_user_name: github-actions[bot]
+          commit_user_email: github-actions[bot]@users.noreply.github.com   
