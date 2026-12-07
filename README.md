@@ -1,59 +1,43 @@
-![Header](./header2.jpeg)
-<h2 align="left">Haii 👋! My name is Rj and I'm a Programmer from Poland!</h2>
 
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/hero-light.svg"><img alt="RJ — Software Engineer" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/hero-dark.svg" width="100%"></picture>
+</p>
 
-<div align="center">
-  <img src="https://github.com/Futuxe/Futuxe/raw/refs/heads/main/profile/stats.svg" alt="stats" />
-  <img src="https://github.com/Futuxe/Futuxe/raw/refs/heads/main/profile/top-langs.svg" alt="top langs" />   
-</div>
+<p align="center">
+<a href="www.acwa.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/socials-1-website-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/socials-1-website-light.svg"><img alt="portfolio" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/socials-1-website-dark.svg" height="52"></picture></a>
+<a href="https://www.facebook.com/cruelnesses"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/socials-2-facebook-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/socials-2-facebook-light.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/socials-2-facebook-dark.svg" height="52"></picture></a>
+<a href="https://spotify.com/callmerj"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/socials-3-spotify-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/socials-3-spotify-light.svg"><img alt="Spotify" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/socials-3-spotify-dark.svg" height="52"></picture></a>
+</p>
 
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/divider-light.svg"><img alt="divider" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/divider-dark.svg" width="100%"></picture>
+</p>
 
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
+<p align="center">
+<a href="https://github.com/octocat"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/terminal-light.svg"><img alt="terminal session for RJ" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/terminal-dark.svg" width="100%"></picture></a>
+</p>
 
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/contrib-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/contrib-light.svg"><img alt="animated contribution graph" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/contrib-dark.svg" width="100%"></picture>
+</p>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
+<p align="center">
+<a href="https://github.com/octocat"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/pulse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/pulse-light.svg"><img alt="contribution heartbeat over the last 90 days" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/pulse-dark.svg" width="100%"></picture></a>
+</p>
 
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/divider-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/divider-2-light.svg"><img alt="divider" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/divider-2-dark.svg" width="100%"></picture>
+</p>
 
-<div align="left">
-  <a href="https://www.youtube.com/@Rjewi" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://discord.gg/JZsQqAhJUp" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="email" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.facebook.com/profile.php?id=&locale=pl_PL" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="facebook logo"  />
-  </a>
-  <a href="https://ko-fi.com/rjewi" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Ko-fi&logo=ko-fi&label=&color=F16061&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="ko-fi logo"  />
-  </a>
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/trophies-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/trophies-light.svg"><img alt="GitHub achievements" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/trophies-dark.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/today-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/today-light.svg"><img alt="today in Ennis: date, moon, weather and quote" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/today-dark.svg" width="49%"></picture>
+</p>
 
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/divider-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/divider-3-light.svg"><img alt="divider" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/divider-3-dark.svg" width="100%"></picture>
+</p>
 
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/Futuxe/Futuxe/output/snake.svg" alt="Snake animation" />
-
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octocat/octocat/asset-t/footer-light.svg"><img alt="footer" src="https://raw.githubusercontent.com/octocat/octocat/asset-t/footer-dark.svg" width="100%"></picture>
+</p>
