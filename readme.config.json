@@ -3,31 +3,31 @@
   "version": 1,
   "kind": "profile",
   "profile": {
-    "login": "octocat",
+    "login": "futuxe",
     "location": {
-      "city": "Ennis",
-      "latitude": 37.77,
-      "longitude": -122.42,
-      "timezone": "America/Los_Angeles"
+      "city": "Ennis, Ireland",
+      "latitude": 52.844,
+      "longitude": -8.986,
+      "timezone": "Europe/Dublin"
     },
     "links": [
       {
-        "icon": "website",
-        "label": "portfolio",
-        "url": "www.acwa.pl",
-        "handle": "acwa.pl"
+        "icon": "spotify",
+        "label": "Spotify",
+        "url": "https://open.spotify.com/user/316rpdbspwoajqkkaturhv7l6dxm",
+        "handle": "call me rj"
       },
       {
-        "icon": "facebook",
+        "icon": "linkedin",
         "label": "LinkedIn",
-        "url": "https://www.facebook.com/cruelnesses",
+        "url": "https://facebook.com/cruelnesses",
         "handle": "fb/cruelnesses"
       },
       {
-        "icon": "spotify",
-        "label": "Spotify",
-        "url": "https://spotify.com/callmerj",
-        "handle": "call me rj"
+        "icon": "website",
+        "label": "Website",
+        "url": "https://www.acwa.pl",
+        "handle": "acwa.pl"
       }
     ]
   },
@@ -40,7 +40,7 @@
     }
   },
   "theme": {
-    "preset": "dracula",
+    "preset": "ultraviolet",
     "overrides": {},
     "font": "jetbrains-mono",
     "headingFont": "jetbrains-mono",
@@ -52,19 +52,19 @@
   },
   "layout": [
     {
-      "id": "r32nr50e69",
+      "id": "relbx2wo6s",
       "align": "center",
       "blocks": [
         {
           "id": "hero",
           "type": "hero",
           "options": {
-            "title": "RJ",
+            "title": "",
             "roles": [
               "Software Engineer",
-              "Network Developer",
-              "Programmer",
-              "Web Developer"
+              "Network Engineer",
+              "Web Developer",
+              "Designer"
             ],
             "typewriter": true,
             "greeting": true,
@@ -73,12 +73,13 @@
             "glitch": true,
             "scanline": true,
             "glow": true
-          }
+          },
+          "link": "www.acwa.pl"
         }
       ]
     },
     {
-      "id": "r32nr4g16a",
+      "id": "relbx53r6t",
       "align": "center",
       "blocks": [
         {
@@ -93,7 +94,7 @@
       ]
     },
     {
-      "id": "r32nr41x6b",
+      "id": "relbx5i66u",
       "align": "center",
       "blocks": [
         {
@@ -107,14 +108,14 @@
       ]
     },
     {
-      "id": "r32nr6l76c",
+      "id": "relbx6sv6v",
       "align": "center",
       "blocks": [
         {
           "id": "terminal",
           "type": "terminal",
           "options": {
-            "title": "futuxe@acwa",
+            "title": "{login}@acwa",
             "prompt": "arrow",
             "cwd": "~",
             "commands": [
@@ -124,46 +125,68 @@
               },
               {
                 "cmd": "cat profile.json",
-                "output": "{m}{ {a}\"login\"{m}: {s}\"{name}\"{m}{?, {a}\"based\"{m}: {s}\"{city}\"?}{?{m}, {a}\"pronouns\"{m}: {s}\"{pronouns}\"?}{?{m}, {a}\"age\"{m}: {n}{age}?}{m},\n{m}  {a}\"repos\"{m}: {n}{repos}{m}, {a}\"followers\"{m}: {n}25564{m}, {a}\"streak\"{m}: {n}394{m}, {a}\"tea\"{m}: {n}british{m} }"
+                "output": "{m}{ {a}\"login\"{m}: {s}\"{login}\"{m}{?, {a}\"based\"{m}: {s}\"{city}\"?}{?{m}, {a}\"pronouns\"{m}: {s}\"{pronouns}\"?}{?{m}, {a}\"age\"{m}: {n}{age}?}{m},\n{m}  {a}\"repos\"{m}: {n}{repos}{m}, {a}\"followers\"{m}: {n}{followers}{m}, {a}\"streak\"{m}: {n}{streak}{m}, {a}\"tea\"{m}: {n}british{m} }"
               },
               {
                 "cmd": "uptime",
-                "output": "{?{m}up {n}{b}3932{/}{m} days  ·  ?}{?{t}on github since 2013{m}  ·  ?}{m}{year} is {t}{year_pct}%{m} done"
+                "output": "{?{m}up {n}{b}{uptime_days}{/}{m} days  ·  ?}{?{t}{uptime_note}{m}  ·  ?}{m}{year} is {t}{year_pct}%{m} done"
               },
               {
-                "cmd": "ls ~/stack",
+                "cmd": "ls ~/.conf",
                 "output": "{stack}"
               }
             ],
             "stack": [
               "python",
-              "dll's",
-              "C#",
-              "C++",
+              "c#",
+              "c++",
               "assembly",
-              "html",
-              "Type Script",
-              "CSS",
-              "PHP",
-              "angular",
+              "php",
               "react js",
-              "java"
+              "html",
+              "css",
+              "type script",
+              "java",
+              "bash"
             ],
             "name": "RJ",
-            "role": "main programmer",
+            "role": "webmaster",
             "company": "www.acwa.pl",
-            "pronouns": "he/she",
-            "birthday": "2010/12/04",
+            "pronouns": "",
+            "birthday": "",
             "chrome": true,
             "statusBar": true,
             "tab": "[{name}] 0:zsh*",
-            "status": "git:main  ·  25723 followers  ·  {clock}"
+            "status": "git:main  ·  {followers} followers  ·  {clock}"
           }
         }
       ]
     },
     {
-      "id": "r32nr2866e",
+      "id": "relbx4pb6w",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "stats",
+          "type": "stats",
+          "options": {
+            "label": "stats · live from github",
+            "tiles": [
+              "year",
+              "allTime",
+              "current",
+              "longest",
+              "stars",
+              "followers"
+            ],
+            "ring": true
+          },
+          "link": "www.acwa.pl"
+        }
+      ]
+    },
+    {
+      "id": "relbx5656x",
       "align": "center",
       "blocks": [
         {
@@ -176,12 +199,13 @@
             "callout": true,
             "beam": true,
             "legend": true
-          }
+          },
+          "link": "www.acwa.pl"
         }
       ]
     },
     {
-      "id": "r32nr16s6f",
+      "id": "relbx20c6y",
       "align": "center",
       "blocks": [
         {
@@ -191,12 +215,13 @@
             "days": "90",
             "label": "heartbeat · last {days} days",
             "bpm": true
-          }
+          },
+          "link": "www.acwa.pl"
         }
       ]
     },
     {
-      "id": "r32nr5if6h",
+      "id": "relbx2xm70",
       "align": "center",
       "blocks": [
         {
@@ -210,7 +235,25 @@
       ]
     },
     {
-      "id": "r32nr4j96p",
+      "id": "rgybm7h08b",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "releases",
+          "type": "releases",
+          "options": {
+            "label": "latest releases",
+            "count": 4,
+            "names": true,
+            "time": "relative",
+            "repos": []
+          },
+          "link": "www.acwa.pl"
+        }
+      ]
+    },
+    {
+      "id": "relbx1fu78",
       "align": "center",
       "blocks": [
         {
@@ -219,7 +262,9 @@
           "options": {
             "label": "achievements",
             "trophies": [
+              "streak",
               "month",
+              "polyglot",
               "veteran",
               "shipper",
               "stars",
@@ -227,7 +272,8 @@
               "consistent"
             ],
             "columns": "4"
-          }
+          },
+          "link": "www.acwa.pl"
         },
         {
           "id": "today",
@@ -243,57 +289,62 @@
                 "author": "Edsger W. Dijkstra"
               },
               {
-                "text": "Make it work, make it right, make it fast.",
-                "author": "Kent Beck"
+                "text": "Most players would die here, but I'm not most players.",
+                "author": "Flamefrags"
               },
               {
-                "text": "Talk is cheap. Show me the code.",
-                "author": "Linus Torvalds"
+                "text": "Fear is the best kind of investment, because with fear, you control everyone.",
+                "author": "Ashswagg"
               },
               {
-                "text": "First, solve the problem. Then, write the code.",
-                "author": "John Johnson"
+                "text": "If this is the day the server falls, then so be it. If we crash... Let the anarchy begin.",
+                "author": "SpokeIsHere"
               },
               {
-                "text": "Premature optimization is the root of all evil.",
-                "author": "Donald Knuth"
+                "text": "\"You might get better, but you're never gonna be perfect.\"",
+                "author": "Eggchan "
               },
               {
-                "text": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
-                "author": "Martin Fowler"
+                "text": "There's something about the truth that keeps it from being perfect.",
+                "author": "JumperWho"
               },
               {
-                "text": "Programs must be written for people to read, and only incidentally for machines to execute.",
-                "author": "Harold Abelson"
+                "text": "I think that might be a futile effort.",
+                "author": "Wemmbu"
               },
               {
-                "text": "The best error message is the one that never shows up.",
-                "author": "Thomas Fuchs"
+                "text": "It's all yours",
+                "author": "ParrotX2"
               },
               {
-                "text": "Deleted code is debugged code.",
-                "author": "Jeff Sickel"
+                "text": "I just want you to remember Jamato, out of everything you've done, I am your greatest creation..",
+                "author": "SpokeIsHere"
               },
               {
-                "text": "Code never lies, comments sometimes do.",
-                "author": "Ron Jeffries"
+                "text": "No way, the infamous chestplate is gone.",
+                "author": "Mapicc"
               },
               {
-                "text": "Simple things should be simple, complex things should be possible.",
-                "author": "Alan Kay"
+                "text": "True farmers don’t kill. That’s the farmer code.",
+                "author": "Lomedy"
               },
               {
-                "text": "The most disastrous thing that you can ever learn is your first programming language.",
-                "author": "Alan Kay"
+                "text": "Please, Parrot. Please... Give that to me... Before you hurt yourself...",
+                "author": "Wifies"
+              },
+              {
+                "text": "Who really has the power, Spoke?",
+                "author": "_________"
               }
             ],
             "unit": "c"
-          }
+          },
+          "link": "www.acwa.pl"
         }
       ]
     },
     {
-      "id": "r32nr6h96q",
+      "id": "relbx7kl79",
       "align": "center",
       "blocks": [
         {
@@ -307,14 +358,14 @@
       ]
     },
     {
-      "id": "r32nro36r",
+      "id": "relbx6107a",
       "align": "center",
       "blocks": [
         {
           "id": "footer",
           "type": "footer",
           "options": {
-            "message": "24/7 coding grind",
+            "message": "24/7 codin' grind",
             "stamp": true,
             "barcode": true,
             "waves": true,
@@ -325,7 +376,7 @@
     }
   ],
   "output": {
-    "branch": "asset-t",
+    "branch": "readme-studio",
     "modes": [
       "dark",
       "light"
