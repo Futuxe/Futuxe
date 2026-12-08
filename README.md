@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-<a href="https://www.acwa.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-1-website-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-1-website-light.svg"><img alt="portfolio" src="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-1-website-dark.svg" height="52"></picture></a>
+<a href="www.acwa.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-1-website-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-1-website-light.svg"><img alt="portfolio" src="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-1-website-dark.svg" height="52"></picture></a>
 <a href="https://www.facebook.com/cruelnesses"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-2-facebook-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-2-facebook-light.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-2-facebook-dark.svg" height="52"></picture></a>
 <a href="https://spotify.com/callmerj"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-3-spotify-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-3-spotify-light.svg"><img alt="Spotify" src="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/socials-3-spotify-dark.svg" height="52"></picture></a>
 </p>
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-<a href="https://www.acwa.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/terminal-light.svg"><img alt="terminal session for RJ" src="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/terminal-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/octocat"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/terminal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/terminal-light.svg"><img alt="terminal session for RJ" src="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/terminal-dark.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-<a href="https://www.acwa.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/pulse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/pulse-light.svg"><img alt="contribution heartbeat over the last 90 days" src="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/pulse-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/octocat"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/pulse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/pulse-light.svg"><img alt="contribution heartbeat over the last 90 days" src="https://raw.githubusercontent.com/Futuxe/Futuxe/asset-t/pulse-dark.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">
